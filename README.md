@@ -1,1 +1,1 @@
-# reinforcement-learning-minecraft
+# Reinforcement Lerning: Aliaidar Abilmansur (endterm project)

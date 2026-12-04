@@ -1,1 +1,1 @@
-# Reinforcement Lerning: Aliaidar Abilmansur (endterm project)
+# Reinforcement Lerning: Aliaidar Abilmansur (endterm/final project)

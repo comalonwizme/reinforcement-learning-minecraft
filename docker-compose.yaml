@@ -1,0 +1,29 @@
+services:
+  paper:
+    image: itzg/minecraft-server:java21
+    environment:
+      EULA: "TRUE"
+      TYPE: PAPER
+      VERSION: "1.20.4"
+      MEMORY: "1G"
+      ONLINE_MODE: "FALSE"
+      LEVEL_TYPE: FLAT
+      DIFFICULTY: peaceful
+      VIEW_DISTANCE: "2"
+      SIMULATION_DISTANCE: "2"
+      SPAWN_PROTECTION: "0"
+      OPS: "bot0,bot1,bot2,bot3,bot4,bot5"
+      ENABLE_RCON: "true"
+      RCON_PASSWORD: "mcrl"
+    ports:
+      - "127.0.0.1:25565:25565"
+    volumes:
+      - paper-data:/data
+    deploy:
+      resources:
+        limits:
+          memory: 1536M
+    restart: unless-stopped
+
+volumes:
+  paper-data:

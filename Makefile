@@ -62,4 +62,4 @@ arena:
 
 # Запустить ботов (столько, сколько имён в BOTS). Остановка: Ctrl+C.
 bots:
-	cd bot && BOT_COUNT=$(words $(BOTS)) node src/index.js
+	cd bot && BOT_COUNT=$(words $(BOTS)) node index.js
